@@ -1,0 +1,126 @@
+import { Company } from "../types";
+
+export const companies: Company[] = [
+  {
+    id: "openai",
+    name: "OpenAI",
+    logo: "🤖",
+    color: "#10a37f",
+    interviewFormat: "Two rounds: Coding (60 min) + System Design (60 min)",
+    focusAreas: [
+      "Refactoring & debugging",
+      "UI from video mockups",
+      "State management & closures",
+      "React or vanilla DOM",
+      "Streaming & async patterns",
+    ],
+    questionWeights: {
+      javascript: 0.35,
+      react: 0.3,
+      "system-design": 0.25,
+      dsa: 0.1,
+    },
+  },
+  {
+    id: "anthropic",
+    name: "Anthropic",
+    logo: "🧠",
+    color: "#d4a373",
+    interviewFormat: "90-min CodeSignal (4 levels) + Live coding",
+    focusAreas: [
+      "Progressive complexity systems",
+      "Modular code design",
+      "Adapting to changing requirements",
+      "Bank/file system/database implementations",
+      "AI safety alignment",
+    ],
+    questionWeights: {
+      javascript: 0.3,
+      react: 0.2,
+      "system-design": 0.3,
+      dsa: 0.2,
+    },
+  },
+  {
+    id: "reddit",
+    name: "Reddit",
+    logo: "👽",
+    color: "#ff4500",
+    interviewFormat: "Phone screen + Onsite (coding & system design)",
+    focusAreas: [
+      "Full-stack capabilities",
+      "Real-time features",
+      "Feed-based UI architecture",
+      "Community-driven features",
+      "State management at scale",
+    ],
+    questionWeights: {
+      javascript: 0.25,
+      react: 0.35,
+      "system-design": 0.25,
+      dsa: 0.15,
+    },
+  },
+  {
+    id: "airbnb",
+    name: "Airbnb",
+    logo: "🏠",
+    color: "#ff5a5f",
+    interviewFormat: "HackerRank + Phone screens + 4-6 onsite interviews",
+    focusAreas: [
+      "Promises & async patterns",
+      "Autocomplete components",
+      "Custom widgets (star rating)",
+      "StoreData patterns",
+      "Strong behavioral component",
+    ],
+    questionWeights: {
+      javascript: 0.3,
+      react: 0.35,
+      "system-design": 0.2,
+      dsa: 0.15,
+    },
+  },
+  {
+    id: "figma",
+    name: "Figma",
+    logo: "🎨",
+    color: "#a259ff",
+    interviewFormat:
+      "CoderPad screen + System design in Figma + 5-round onsite",
+    focusAreas: [
+      "Tree/graph traversal",
+      "Undo/redo systems",
+      "Canvas/rendering concepts",
+      "Layers & components",
+      "DFS/BFS for UI hierarchies",
+    ],
+    questionWeights: {
+      javascript: 0.25,
+      react: 0.25,
+      "system-design": 0.25,
+      dsa: 0.25,
+    },
+  },
+  {
+    id: "databricks",
+    name: "Databricks",
+    logo: "⚡",
+    color: "#ff3621",
+    interviewFormat:
+      "7-step: Screen → Tech → Team → Panel (4-6) → Refs → Committee → Offer",
+    focusAreas: [
+      "Async data fetching",
+      "Scalable frontend architecture",
+      "API design & data sync",
+      "Figma to implementation",
+      "Build systems & performance",
+    ],
+    questionWeights: {
+      javascript: 0.25,
+      react: 0.3,
+      "system-design": 0.3,
+      dsa: 0.15,
+    },
+  },
+];
